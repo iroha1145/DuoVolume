@@ -83,4 +83,8 @@ py build.py
 - [Vector](https://github.com/JingMatrix/Vector)：模块运行的框架
 - [libxposed](https://github.com/libxposed)：模块接口，Apache-2.0 许可
 
+## 许可证
+
+[MIT](LICENSE)。可以自由使用、修改和再发布，保留版权声明即可。
+
 本项目是个人作品，和小米公司无关。使用风险自负。
