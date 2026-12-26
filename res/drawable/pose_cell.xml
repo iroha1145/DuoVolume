@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- activated：这一格设为互换。selected：手机现在就是这个姿态。 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_activated="true" android:state_selected="true">
+        <shape>
+            <solid android:color="@color/accent" />
+            <stroke android:width="3dp" android:color="@color/text" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item android:state_activated="true">
+        <shape>
+            <solid android:color="@color/accent" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item android:state_selected="true">
+        <shape>
+            <solid android:color="@color/inset" />
+            <stroke android:width="3dp" android:color="@color/text" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="@color/inset" />
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+</selector>

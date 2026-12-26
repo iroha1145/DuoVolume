@@ -1,0 +1,10 @@
+# 签名密钥和密码，绝不能提交
+signing/
+*.p12
+*.jks
+*.keystore
+
+# 构建产物和自动下载的依赖
+.deps/
+build/
+*.apk

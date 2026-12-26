@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.duovolume.fold">
+
+    <!-- 只有同一签名的本应用能查询 system_server 里的模块状态。 -->
+    <permission
+        android:name="com.duovolume.fold.permission.QUERY_STATUS"
+        android:protectionLevel="signature" />
+    <uses-permission android:name="com.duovolume.fold.permission.QUERY_STATUS" />
+
+    <application
+        android:name=".app.App"
+        android:allowBackup="false"
+        android:description="@string/module_description"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:theme="@style/AppTheme">
+
+        <!-- 外屏平时锁定竖屏。不跟着传感器转，横着拿时打开这个页面也只会显示“正着拿”，点按钮就改错姿态。 -->
+        <activity
+            android:name=".app.MainActivity"
+            android:exported="true"
+            android:screenOrientation="fullSensor">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 框架通过它把服务接口交给界面，见 libxposed service 文档。 -->
+        <provider
+            android:name=".app.ServiceProvider"
+            android:authorities="com.duovolume.fold.XposedService"
+            android:exported="true" />
+    </application>
+</manifest>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif" text-anchor="middle">
+  <rect width="1200" height="430" rx="28" fill="#F3F4F6"/>
+  <defs>
+    <g id="phone">
+      <rect x="-65" y="-100" width="130" height="200" rx="18" fill="#FFFFFF" stroke="#15181C" stroke-width="5"/>
+      <circle cx="0" cy="-78" r="5" fill="#15181C"/>
+    </g>
+  </defs>
+  <g transform="translate(150 200)">
+    <use href="#phone"/>
+    <rect x="68" y="-62" width="14" height="44" rx="5" fill="#1F62E0"/><rect x="68" y="-10" width="14" height="44" rx="5" fill="#9AA3AF"/>
+    <text x="106" y="-28" font-size="36" font-weight="700" fill="#1F62E0">＋</text><text x="106" y="24" font-size="36" font-weight="700" fill="#5F6874">－</text>
+  </g>
+  <g transform="translate(450 200)">
+    <use href="#phone" transform="rotate(-90)"/>
+    <rect x="-62" y="-82" width="44" height="14" rx="5" fill="#1F62E0"/><rect x="-10" y="-82" width="44" height="14" rx="5" fill="#9AA3AF"/>
+    <text x="-40" y="-92" font-size="36" font-weight="700" fill="#1F62E0">＋</text><text x="12" y="-92" font-size="36" font-weight="700" fill="#5F6874">－</text>
+  </g>
+  <g transform="translate(750 200)">
+    <use href="#phone" transform="rotate(180)"/>
+    <rect x="-82" y="-34" width="14" height="44" rx="5" fill="#1F62E0"/><rect x="-82" y="18" width="14" height="44" rx="5" fill="#9AA3AF"/>
+    <text x="-106" y="0" font-size="36" font-weight="700" fill="#1F62E0">＋</text><text x="-106" y="52" font-size="36" font-weight="700" fill="#5F6874">－</text>
+  </g>
+  <g transform="translate(1050 200)">
+    <use href="#phone" transform="rotate(90)"/>
+    <rect x="18" y="68" width="44" height="14" rx="5" fill="#1F62E0"/><rect x="-34" y="68" width="44" height="14" rx="5" fill="#9AA3AF"/>
+    <text x="40" y="116" font-size="36" font-weight="700" fill="#1F62E0">＋</text><text x="-12" y="116" font-size="36" font-weight="700" fill="#5F6874">－</text>
+  </g>
+  <g font-size="26" font-weight="700" fill="#15181C">
+    <text x="150" y="362">正着拿</text><text x="450" y="362">左转 90°</text><text x="750" y="362">倒过来</text><text x="1050" y="362">右转 90°</text>
+  </g>
+  <g font-size="21" fill="#5F6874">
+    <text x="150" y="396">和出厂一样</text><text x="450" y="396">和出厂一样</text><text x="750" y="396" fill="#1F62E0" font-weight="700">自动互换，上面还是加</text><text x="1050" y="396">和出厂一样</text>
+  </g>
+</svg>

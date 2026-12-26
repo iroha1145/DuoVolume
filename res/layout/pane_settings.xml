@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <LinearLayout style="@style/Card">
+
+        <Switch
+            android:id="@+id/enabled"
+            style="@style/Setting"
+            android:text="@string/enabled"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/Body"
+            android:text="@string/enabled_summary" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/Card">
+
+        <Switch
+            android:id="@+id/gravity"
+            style="@style/Setting"
+            android:text="@string/gravity" />
+
+        <TextView
+            style="@style/Body"
+            android:layout_marginBottom="16dp"
+            android:text="@string/gravity_summary" />
+
+        <Switch
+            android:id="@+id/screen_off"
+            style="@style/Setting"
+            android:text="@string/screen_off" />
+
+        <TextView
+            style="@style/Body"
+            android:text="@string/screen_off_summary" />
+    </LinearLayout>
+
+    <LinearLayout style="@style/Card">
+
+        <TextView
+            style="@style/CardTitle"
+            android:text="@string/combos_title" />
+
+        <!-- 顺序必须和 ComboMode 的枚举顺序一致。 -->
+        <RadioGroup
+            android:id="@+id/combos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RadioButton
+                android:id="@+id/combos_physical"
+                style="@style/Choice"
+                android:text="@string/combos_physical" />
+
+            <RadioButton
+                android:id="@+id/combos_any"
+                style="@style/Choice"
+                android:text="@string/combos_any" />
+
+            <RadioButton
+                android:id="@+id/combos_follow"
+                style="@style/Choice"
+                android:text="@string/combos_follow" />
+        </RadioGroup>
+    </LinearLayout>
+
+    <LinearLayout style="@style/Card">
+
+        <TextView
+            style="@style/CardTitle"
+            android:text="@string/poses_title" />
+
+        <TextView
+            style="@style/Body"
+            android:text="@string/poses_summary" />
+
+        <TextView
+            style="@style/Body"
+            android:layout_marginTop="16dp"
+            android:text="@string/inner"
+            android:textColor="@color/text" />
+
+        <LinearLayout
+            android:id="@+id/inner_cells"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+
+        <TextView
+            style="@style/Body"
+            android:layout_marginTop="16dp"
+            android:text="@string/outer"
+            android:textColor="@color/text" />
+
+        <LinearLayout
+            android:id="@+id/outer_cells"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal" />
+
+        <Button
+            android:id="@+id/reset_table"
+            style="@style/Action"
+            android:layout_marginTop="16dp"
+            android:text="@string/reset_table" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/diagnostics"
+        style="@style/Action"
+        android:layout_marginTop="0dp"
+        android:background="@drawable/card"
+        android:text="@string/diagnostics" />
+</merge>

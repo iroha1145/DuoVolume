@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DuoVolume</string>
+    <string name="module_description">小米 18 Fold 动态音量键：竖着拿时，上面的键永远加音量，倒过来也一样；横着拿默认和出厂一样。每个姿态都能单独改。只需勾选「系统框架」。</string>
+
+    <string name="key_up">实体上键</string>
+    <string name="key_down">实体下键</string>
+    <string name="volume_up">＋ 音量加</string>
+    <string name="volume_down">－ 音量减</string>
+
+    <string name="test_title">按键测试</string>
+    <string name="test_hint">停留在这个页面，按一下机身音量键，看看它现在是加还是减。</string>
+
+    <string name="enabled">动态音量键</string>
+    <string name="enabled_summary">竖着拿时，上面的键永远加音量，倒过来也一样；横着拿默认和出厂一样。每个姿态都能在「各姿态的方向」里单独改。关闭后恢复出厂的固定方向。</string>
+
+    <string name="gravity">忽略旋转锁定，按重力判断</string>
+    <string name="gravity_summary">关闭时跟着屏幕画面走，画面没转，按键就不换。打开后看手机实际怎么拿，锁定了旋转、桌面不会转也照样换。</string>
+
+    <string name="combos_title">截屏和关机菜单</string>
+    <string name="combos_physical">固定用实体键（推荐）\n电源 + 实体下键截屏，电源 + 实体上键弹关机菜单，不随方向变</string>
+    <string name="combos_any">电源 + 任意音量键都截屏\n关机菜单改为长按电源键</string>
+    <string name="combos_follow">跟着加减方向走\n电源 + 当前的减键截屏，电源 + 当前的加键弹关机菜单</string>
+
+    <string name="screen_off">息屏后保持最后的方向</string>
+    <string name="screen_off_summary">关闭时，息屏立即恢复出厂方向，放在口袋里盲按不会反，息屏双击音量下键也还是原来那个键。</string>
+
+    <string name="poses_title">各姿态的方向</string>
+    <string name="poses_summary">蓝色表示这个姿态下两个键互换，粗框是手机现在的姿态。点一下可以改。</string>
+    <string name="inner">内屏（展开）</string>
+    <string name="outer">外屏（合上）</string>
+    <string name="flip_current">当前姿态的加减反了，换过来</string>
+    <string name="reset_table">恢复默认方向表</string>
+
+    <string name="diagnostics">复制诊断信息</string>
+    <string name="copied">已复制</string>
+</resources>
